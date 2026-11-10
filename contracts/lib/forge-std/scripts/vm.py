@@ -10,6 +10,8 @@ from pathlib import Path
 from typing import Callable, Optional, Union
 from urllib import request
 
+import utils.transport
+import utils.session
 VoidFn = Callable[[], None]
 
 CHEATCODES_JSON_URL = "https://raw.githubusercontent.com/foundry-rs/foundry/master/crates/cheatcodes/assets/cheatcodes.json"
