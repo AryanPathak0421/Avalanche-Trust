@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "node init && next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
